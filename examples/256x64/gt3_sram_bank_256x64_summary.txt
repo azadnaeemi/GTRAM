@@ -1,0 +1,16 @@
+bank (words x bits)                256x64
+array (rows x cols)                64x256
+capacity (bits)                    16384
+clock period (ps)                  700
+array LEF size (um)                6.258 x 74.304 (464.99 um2)
+array leakage, settled DC (uW)     1.949
+array read wl->dout (ps)           292.4
+array sae->dout (ps)               76.39
+array bitline development (ps)     216
+array write (ps)                   393
+synthesis cell area (um2)          492.537037
+synthesis logic area (um2)         27.5426
+bank LEF size (um)                 8.358 x 76.032
+bank area (um2)                    635.48
+bit density (Mb/mm2, Mb = 2^20)    24.59
+post-route std-cell area (um2)     31.698

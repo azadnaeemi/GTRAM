@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : area
+Design : gt3_sram_bank_1024x64
+Version: V-2023.12-SP5
+Date   : Tue Dec  8 11:06:18 2026
+****************************************
+
+Library(s) Used:
+
+    gt3_rvt_tt_0p7v25c (File: syn/db/gt3_rvt_tt_0p7v25c.db)
+    gt3_lvt_tt_0p7v25c (File: syn/db/gt3_lvt_tt_0p7v25c.db)
+    gt3_sram_array_256x256 (File: syn/db/gt3_sram_array_256x256.db)
+
+Number of ports:                          419
+Number of nets:                           895
+Number of cells:                          479
+Number of combinational cells:            333
+Number of sequential cells:               142
+Number of macros/black boxes:               1
+Number of buf/inv:                         18
+Number of references:                      12
+
+Combinational area:                  6.211296
+Buf/Inv area:                        0.308448
+Noncombinational area:              25.764479
+Macro/Black Box area:             1663.369385
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  1695.345160
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area           Local cell area
+                                  ------------------  ------------------------------ 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes      Design
+--------------------------------  ---------  -------  --------  ---------  ---------  --------------------------------------------
+gt3_sram_bank_1024x64             1695.3452    100.0    0.1814    25.7645  1663.3694  gt3_sram_bank_1024x64
+u_col_mux_decoder                    0.3750      0.0    0.3750     0.0000     0.0000  col_mux_decoder_NUM_COL_MUX4_ADDR_WIDTH_COL2
+u_wl_decoder                         5.6549      0.3    5.6549     0.0000     0.0000  wl_decoder_ADDR_WIDTH8_NUM_ROWS256
+--------------------------------  ---------  -------  --------  ---------  ---------  --------------------------------------------
+Total                                                   6.2113    25.7645  1663.3694
+
+1

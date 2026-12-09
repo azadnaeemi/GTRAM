@@ -1,0 +1,6 @@
+source            sram_array_64x256.out.mt0.csv
+leakage_uW        1.949
+write_ps          393   (twrite1 393, twrite2 390.4)
+tdiff_ps          216
+tsa_ps            76.39
+read_ps           292.39   (tdiff + tsa)

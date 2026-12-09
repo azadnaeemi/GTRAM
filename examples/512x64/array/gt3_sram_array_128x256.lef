@@ -1,0 +1,2737 @@
+
+# BSD 3-Clause License
+#
+# Copyright 2026 Dongwon Jang, Piyush Kumar, Azad Naeemi, or Georgia Institute of Technology
+#
+# Redistribution and use in source and binary forms, with or without 
+# modification, are permitted provided that the following conditions are met:
+#
+# 1. Redistributions of source code must retain the above copyright notice, 
+# this list of conditions and the following disclaimer.
+#
+# 2. Redistributions in binary form must reproduce the above copyright notice, 
+# this list of conditions and the following disclaimer in the documentation 
+# and/or other materials provided with the distribution.
+#
+# 3. Neither the name of the copyright holder nor the names of its contributors 
+# may be used to endorse or promote products derived from this software without 
+# specific prior written permission.
+#
+# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” 
+# AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, 
+# THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE 
+# ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE 
+# FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES 
+# (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; 
+# LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND 
+# ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT 
+# (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS 
+# SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+SITE gt3v1
+ CLASS CORE ;
+ SIZE 0.042 BY 0.144 ;
+ SYMMETRY X Y ;
+END gt3v1
+
+MACRO gt3_sram_array_128x256
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SYMMETRY X Y ;
+  SITE gt3v1 ;
+  FOREIGN gt3_sram_array_128x256 0 0 ;
+  SIZE 11.634 BY 74.304 ;
+  PIN wl[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.056 36.918 0.07 37.386 ;
+    END
+  END wl[0]
+  PIN wl[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.14 36.918 0.154 37.386 ;
+    END
+  END wl[1]
+  PIN wl[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.224 36.918 0.238 37.386 ;
+    END
+  END wl[2]
+  PIN wl[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.308 36.918 0.322 37.386 ;
+    END
+  END wl[3]
+  PIN wl[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.392 36.918 0.406 37.386 ;
+    END
+  END wl[4]
+  PIN wl[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.476 36.918 0.49 37.386 ;
+    END
+  END wl[5]
+  PIN wl[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.56 36.918 0.574 37.386 ;
+    END
+  END wl[6]
+  PIN wl[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.644 36.918 0.658 37.386 ;
+    END
+  END wl[7]
+  PIN wl[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.728 36.918 0.742 37.386 ;
+    END
+  END wl[8]
+  PIN wl[9]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.812 36.918 0.826 37.386 ;
+    END
+  END wl[9]
+  PIN wl[10]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.896 36.918 0.91 37.386 ;
+    END
+  END wl[10]
+  PIN wl[11]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 0.98 36.918 0.994 37.386 ;
+    END
+  END wl[11]
+  PIN wl[12]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.064 36.918 1.078 37.386 ;
+    END
+  END wl[12]
+  PIN wl[13]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.148 36.918 1.162 37.386 ;
+    END
+  END wl[13]
+  PIN wl[14]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.232 36.918 1.246 37.386 ;
+    END
+  END wl[14]
+  PIN wl[15]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.316 36.918 1.33 37.386 ;
+    END
+  END wl[15]
+  PIN wl[16]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.4 36.918 1.414 37.386 ;
+    END
+  END wl[16]
+  PIN wl[17]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.484 36.918 1.498 37.386 ;
+    END
+  END wl[17]
+  PIN wl[18]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.568 36.918 1.582 37.386 ;
+    END
+  END wl[18]
+  PIN wl[19]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.652 36.918 1.666 37.386 ;
+    END
+  END wl[19]
+  PIN wl[20]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.736 36.918 1.75 37.386 ;
+    END
+  END wl[20]
+  PIN wl[21]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.82 36.918 1.834 37.386 ;
+    END
+  END wl[21]
+  PIN wl[22]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.904 36.918 1.918 37.386 ;
+    END
+  END wl[22]
+  PIN wl[23]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 1.988 36.918 2.002 37.386 ;
+    END
+  END wl[23]
+  PIN wl[24]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.072 36.918 2.086 37.386 ;
+    END
+  END wl[24]
+  PIN wl[25]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.156 36.918 2.17 37.386 ;
+    END
+  END wl[25]
+  PIN wl[26]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.24 36.918 2.254 37.386 ;
+    END
+  END wl[26]
+  PIN wl[27]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.324 36.918 2.338 37.386 ;
+    END
+  END wl[27]
+  PIN wl[28]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.408 36.918 2.422 37.386 ;
+    END
+  END wl[28]
+  PIN wl[29]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.492 36.918 2.506 37.386 ;
+    END
+  END wl[29]
+  PIN wl[30]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.576 36.918 2.59 37.386 ;
+    END
+  END wl[30]
+  PIN wl[31]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.66 36.918 2.674 37.386 ;
+    END
+  END wl[31]
+  PIN wl[32]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.744 36.918 2.758 37.386 ;
+    END
+  END wl[32]
+  PIN wl[33]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.828 36.918 2.842 37.386 ;
+    END
+  END wl[33]
+  PIN wl[34]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.912 36.918 2.926 37.386 ;
+    END
+  END wl[34]
+  PIN wl[35]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 2.996 36.918 3.01 37.386 ;
+    END
+  END wl[35]
+  PIN wl[36]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.08 36.918 3.094 37.386 ;
+    END
+  END wl[36]
+  PIN wl[37]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.164 36.918 3.178 37.386 ;
+    END
+  END wl[37]
+  PIN wl[38]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.248 36.918 3.262 37.386 ;
+    END
+  END wl[38]
+  PIN wl[39]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.332 36.918 3.346 37.386 ;
+    END
+  END wl[39]
+  PIN wl[40]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.416 36.918 3.43 37.386 ;
+    END
+  END wl[40]
+  PIN wl[41]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.5 36.918 3.514 37.386 ;
+    END
+  END wl[41]
+  PIN wl[42]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.584 36.918 3.598 37.386 ;
+    END
+  END wl[42]
+  PIN wl[43]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.668 36.918 3.682 37.386 ;
+    END
+  END wl[43]
+  PIN wl[44]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.752 36.918 3.766 37.386 ;
+    END
+  END wl[44]
+  PIN wl[45]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.836 36.918 3.85 37.386 ;
+    END
+  END wl[45]
+  PIN wl[46]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 3.92 36.918 3.934 37.386 ;
+    END
+  END wl[46]
+  PIN wl[47]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.004 36.918 4.018 37.386 ;
+    END
+  END wl[47]
+  PIN wl[48]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.088 36.918 4.102 37.386 ;
+    END
+  END wl[48]
+  PIN wl[49]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.172 36.918 4.186 37.386 ;
+    END
+  END wl[49]
+  PIN wl[50]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.256 36.918 4.27 37.386 ;
+    END
+  END wl[50]
+  PIN wl[51]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.34 36.918 4.354 37.386 ;
+    END
+  END wl[51]
+  PIN wl[52]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.424 36.918 4.438 37.386 ;
+    END
+  END wl[52]
+  PIN wl[53]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.508 36.918 4.522 37.386 ;
+    END
+  END wl[53]
+  PIN wl[54]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.592 36.918 4.606 37.386 ;
+    END
+  END wl[54]
+  PIN wl[55]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.676 36.918 4.69 37.386 ;
+    END
+  END wl[55]
+  PIN wl[56]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.76 36.918 4.774 37.386 ;
+    END
+  END wl[56]
+  PIN wl[57]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.844 36.918 4.858 37.386 ;
+    END
+  END wl[57]
+  PIN wl[58]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 4.928 36.918 4.942 37.386 ;
+    END
+  END wl[58]
+  PIN wl[59]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 5.012 36.918 5.026 37.386 ;
+    END
+  END wl[59]
+  PIN wl[60]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 5.096 36.918 5.11 37.386 ;
+    END
+  END wl[60]
+  PIN wl[61]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 5.18 36.918 5.194 37.386 ;
+    END
+  END wl[61]
+  PIN wl[62]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 5.264 36.918 5.278 37.386 ;
+    END
+  END wl[62]
+  PIN wl[63]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 5.348 36.918 5.362 37.386 ;
+    END
+  END wl[63]
+  PIN wl[64]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.272 36.918 6.286 37.386 ;
+    END
+  END wl[64]
+  PIN wl[65]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.356 36.918 6.37 37.386 ;
+    END
+  END wl[65]
+  PIN wl[66]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.44 36.918 6.454 37.386 ;
+    END
+  END wl[66]
+  PIN wl[67]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.524 36.918 6.538 37.386 ;
+    END
+  END wl[67]
+  PIN wl[68]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.608 36.918 6.622 37.386 ;
+    END
+  END wl[68]
+  PIN wl[69]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.692 36.918 6.706 37.386 ;
+    END
+  END wl[69]
+  PIN wl[70]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.776 36.918 6.79 37.386 ;
+    END
+  END wl[70]
+  PIN wl[71]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.86 36.918 6.874 37.386 ;
+    END
+  END wl[71]
+  PIN wl[72]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 6.944 36.918 6.958 37.386 ;
+    END
+  END wl[72]
+  PIN wl[73]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.028 36.918 7.042 37.386 ;
+    END
+  END wl[73]
+  PIN wl[74]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.112 36.918 7.126 37.386 ;
+    END
+  END wl[74]
+  PIN wl[75]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.196 36.918 7.21 37.386 ;
+    END
+  END wl[75]
+  PIN wl[76]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.28 36.918 7.294 37.386 ;
+    END
+  END wl[76]
+  PIN wl[77]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.364 36.918 7.378 37.386 ;
+    END
+  END wl[77]
+  PIN wl[78]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.448 36.918 7.462 37.386 ;
+    END
+  END wl[78]
+  PIN wl[79]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.532 36.918 7.546 37.386 ;
+    END
+  END wl[79]
+  PIN wl[80]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.616 36.918 7.63 37.386 ;
+    END
+  END wl[80]
+  PIN wl[81]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.7 36.918 7.714 37.386 ;
+    END
+  END wl[81]
+  PIN wl[82]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.784 36.918 7.798 37.386 ;
+    END
+  END wl[82]
+  PIN wl[83]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.868 36.918 7.882 37.386 ;
+    END
+  END wl[83]
+  PIN wl[84]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 7.952 36.918 7.966 37.386 ;
+    END
+  END wl[84]
+  PIN wl[85]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.036 36.918 8.05 37.386 ;
+    END
+  END wl[85]
+  PIN wl[86]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.12 36.918 8.134 37.386 ;
+    END
+  END wl[86]
+  PIN wl[87]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.204 36.918 8.218 37.386 ;
+    END
+  END wl[87]
+  PIN wl[88]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.288 36.918 8.302 37.386 ;
+    END
+  END wl[88]
+  PIN wl[89]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.372 36.918 8.386 37.386 ;
+    END
+  END wl[89]
+  PIN wl[90]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.456 36.918 8.47 37.386 ;
+    END
+  END wl[90]
+  PIN wl[91]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.54 36.918 8.554 37.386 ;
+    END
+  END wl[91]
+  PIN wl[92]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.624 36.918 8.638 37.386 ;
+    END
+  END wl[92]
+  PIN wl[93]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.708 36.918 8.722 37.386 ;
+    END
+  END wl[93]
+  PIN wl[94]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.792 36.918 8.806 37.386 ;
+    END
+  END wl[94]
+  PIN wl[95]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.876 36.918 8.89 37.386 ;
+    END
+  END wl[95]
+  PIN wl[96]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 8.96 36.918 8.974 37.386 ;
+    END
+  END wl[96]
+  PIN wl[97]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.044 36.918 9.058 37.386 ;
+    END
+  END wl[97]
+  PIN wl[98]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.128 36.918 9.142 37.386 ;
+    END
+  END wl[98]
+  PIN wl[99]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.212 36.918 9.226 37.386 ;
+    END
+  END wl[99]
+  PIN wl[100]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.296 36.918 9.31 37.386 ;
+    END
+  END wl[100]
+  PIN wl[101]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.38 36.918 9.394 37.386 ;
+    END
+  END wl[101]
+  PIN wl[102]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.464 36.918 9.478 37.386 ;
+    END
+  END wl[102]
+  PIN wl[103]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.548 36.918 9.562 37.386 ;
+    END
+  END wl[103]
+  PIN wl[104]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.632 36.918 9.646 37.386 ;
+    END
+  END wl[104]
+  PIN wl[105]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.716 36.918 9.73 37.386 ;
+    END
+  END wl[105]
+  PIN wl[106]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.8 36.918 9.814 37.386 ;
+    END
+  END wl[106]
+  PIN wl[107]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.884 36.918 9.898 37.386 ;
+    END
+  END wl[107]
+  PIN wl[108]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 9.968 36.918 9.982 37.386 ;
+    END
+  END wl[108]
+  PIN wl[109]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.052 36.918 10.066 37.386 ;
+    END
+  END wl[109]
+  PIN wl[110]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.136 36.918 10.15 37.386 ;
+    END
+  END wl[110]
+  PIN wl[111]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.22 36.918 10.234 37.386 ;
+    END
+  END wl[111]
+  PIN wl[112]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.304 36.918 10.318 37.386 ;
+    END
+  END wl[112]
+  PIN wl[113]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.388 36.918 10.402 37.386 ;
+    END
+  END wl[113]
+  PIN wl[114]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.472 36.918 10.486 37.386 ;
+    END
+  END wl[114]
+  PIN wl[115]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.556 36.918 10.57 37.386 ;
+    END
+  END wl[115]
+  PIN wl[116]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.64 36.918 10.654 37.386 ;
+    END
+  END wl[116]
+  PIN wl[117]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.724 36.918 10.738 37.386 ;
+    END
+  END wl[117]
+  PIN wl[118]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.808 36.918 10.822 37.386 ;
+    END
+  END wl[118]
+  PIN wl[119]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.892 36.918 10.906 37.386 ;
+    END
+  END wl[119]
+  PIN wl[120]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 10.976 36.918 10.99 37.386 ;
+    END
+  END wl[120]
+  PIN wl[121]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.06 36.918 11.074 37.386 ;
+    END
+  END wl[121]
+  PIN wl[122]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.144 36.918 11.158 37.386 ;
+    END
+  END wl[122]
+  PIN wl[123]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.228 36.918 11.242 37.386 ;
+    END
+  END wl[123]
+  PIN wl[124]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.312 36.918 11.326 37.386 ;
+    END
+  END wl[124]
+  PIN wl[125]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.396 36.918 11.41 37.386 ;
+    END
+  END wl[125]
+  PIN wl[126]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.48 36.918 11.494 37.386 ;
+    END
+  END wl[126]
+  PIN wl[127]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M3 ;
+        RECT 11.564 36.918 11.578 37.386 ;
+    END
+  END wl[127]
+  PIN din[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 0.0945 11.634 0.1155 ;
+    END
+  END din[0]
+  PIN din[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 1.2465 11.634 1.2675 ;
+    END
+  END din[1]
+  PIN din[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 2.3985 11.634 2.4195 ;
+    END
+  END din[2]
+  PIN din[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 3.5505 11.634 3.5715 ;
+    END
+  END din[3]
+  PIN din[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 4.7025 11.634 4.7235 ;
+    END
+  END din[4]
+  PIN din[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 5.8545 11.634 5.8755 ;
+    END
+  END din[5]
+  PIN din[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 7.0065 11.634 7.0275 ;
+    END
+  END din[6]
+  PIN din[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 8.1585 11.634 8.1795 ;
+    END
+  END din[7]
+  PIN din[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 9.3105 11.634 9.3315 ;
+    END
+  END din[8]
+  PIN din[9]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 10.4625 11.634 10.4835 ;
+    END
+  END din[9]
+  PIN din[10]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 11.6145 11.634 11.6355 ;
+    END
+  END din[10]
+  PIN din[11]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 12.7665 11.634 12.7875 ;
+    END
+  END din[11]
+  PIN din[12]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 13.9185 11.634 13.9395 ;
+    END
+  END din[12]
+  PIN din[13]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 15.0705 11.634 15.0915 ;
+    END
+  END din[13]
+  PIN din[14]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 16.2225 11.634 16.2435 ;
+    END
+  END din[14]
+  PIN din[15]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 17.3745 11.634 17.3955 ;
+    END
+  END din[15]
+  PIN din[16]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 18.5265 11.634 18.5475 ;
+    END
+  END din[16]
+  PIN din[17]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 19.6785 11.634 19.6995 ;
+    END
+  END din[17]
+  PIN din[18]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 20.8305 11.634 20.8515 ;
+    END
+  END din[18]
+  PIN din[19]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 21.9825 11.634 22.0035 ;
+    END
+  END din[19]
+  PIN din[20]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 23.1345 11.634 23.1555 ;
+    END
+  END din[20]
+  PIN din[21]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 24.2865 11.634 24.3075 ;
+    END
+  END din[21]
+  PIN din[22]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 25.4385 11.634 25.4595 ;
+    END
+  END din[22]
+  PIN din[23]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 26.5905 11.634 26.6115 ;
+    END
+  END din[23]
+  PIN din[24]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 27.7425 11.634 27.7635 ;
+    END
+  END din[24]
+  PIN din[25]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 28.8945 11.634 28.9155 ;
+    END
+  END din[25]
+  PIN din[26]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 30.0465 11.634 30.0675 ;
+    END
+  END din[26]
+  PIN din[27]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 31.1985 11.634 31.2195 ;
+    END
+  END din[27]
+  PIN din[28]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 32.3505 11.634 32.3715 ;
+    END
+  END din[28]
+  PIN din[29]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 33.5025 11.634 33.5235 ;
+    END
+  END din[29]
+  PIN din[30]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 34.6545 11.634 34.6755 ;
+    END
+  END din[30]
+  PIN din[31]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 35.8065 11.634 35.8275 ;
+    END
+  END din[31]
+  PIN din[32]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 37.5345 11.634 37.5555 ;
+    END
+  END din[32]
+  PIN din[33]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 38.6865 11.634 38.7075 ;
+    END
+  END din[33]
+  PIN din[34]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 39.8385 11.634 39.8595 ;
+    END
+  END din[34]
+  PIN din[35]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 40.9905 11.634 41.0115 ;
+    END
+  END din[35]
+  PIN din[36]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 42.1425 11.634 42.1635 ;
+    END
+  END din[36]
+  PIN din[37]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 43.2945 11.634 43.3155 ;
+    END
+  END din[37]
+  PIN din[38]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 44.4465 11.634 44.4675 ;
+    END
+  END din[38]
+  PIN din[39]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 45.5985 11.634 45.6195 ;
+    END
+  END din[39]
+  PIN din[40]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 46.7505 11.634 46.7715 ;
+    END
+  END din[40]
+  PIN din[41]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 47.9025 11.634 47.9235 ;
+    END
+  END din[41]
+  PIN din[42]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 49.0545 11.634 49.0755 ;
+    END
+  END din[42]
+  PIN din[43]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 50.2065 11.634 50.2275 ;
+    END
+  END din[43]
+  PIN din[44]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 51.3585 11.634 51.3795 ;
+    END
+  END din[44]
+  PIN din[45]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 52.5105 11.634 52.5315 ;
+    END
+  END din[45]
+  PIN din[46]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 53.6625 11.634 53.6835 ;
+    END
+  END din[46]
+  PIN din[47]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 54.8145 11.634 54.8355 ;
+    END
+  END din[47]
+  PIN din[48]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 55.9665 11.634 55.9875 ;
+    END
+  END din[48]
+  PIN din[49]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 57.1185 11.634 57.1395 ;
+    END
+  END din[49]
+  PIN din[50]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 58.2705 11.634 58.2915 ;
+    END
+  END din[50]
+  PIN din[51]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 59.4225 11.634 59.4435 ;
+    END
+  END din[51]
+  PIN din[52]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 60.5745 11.634 60.5955 ;
+    END
+  END din[52]
+  PIN din[53]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 61.7265 11.634 61.7475 ;
+    END
+  END din[53]
+  PIN din[54]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 62.8785 11.634 62.8995 ;
+    END
+  END din[54]
+  PIN din[55]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 64.0305 11.634 64.0515 ;
+    END
+  END din[55]
+  PIN din[56]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 65.1825 11.634 65.2035 ;
+    END
+  END din[56]
+  PIN din[57]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 66.3345 11.634 66.3555 ;
+    END
+  END din[57]
+  PIN din[58]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 67.4865 11.634 67.5075 ;
+    END
+  END din[58]
+  PIN din[59]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 68.6385 11.634 68.6595 ;
+    END
+  END din[59]
+  PIN din[60]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 69.7905 11.634 69.8115 ;
+    END
+  END din[60]
+  PIN din[61]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 70.9425 11.634 70.9635 ;
+    END
+  END din[61]
+  PIN din[62]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 72.0945 11.634 72.1155 ;
+    END
+  END din[62]
+  PIN din[63]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 73.2465 11.634 73.2675 ;
+    END
+  END din[63]
+  PIN dout[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 0.8165 11.634 0.8375 ;
+    END
+  END dout[0]
+  PIN dout[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 1.9685 11.634 1.9895 ;
+    END
+  END dout[1]
+  PIN dout[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 3.1205 11.634 3.1415 ;
+    END
+  END dout[2]
+  PIN dout[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 4.2725 11.634 4.2935 ;
+    END
+  END dout[3]
+  PIN dout[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 5.4245 11.634 5.4455 ;
+    END
+  END dout[4]
+  PIN dout[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 6.5765 11.634 6.5975 ;
+    END
+  END dout[5]
+  PIN dout[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 7.7285 11.634 7.7495 ;
+    END
+  END dout[6]
+  PIN dout[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 8.8805 11.634 8.9015 ;
+    END
+  END dout[7]
+  PIN dout[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 10.0325 11.634 10.0535 ;
+    END
+  END dout[8]
+  PIN dout[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 11.1845 11.634 11.2055 ;
+    END
+  END dout[9]
+  PIN dout[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 12.3365 11.634 12.3575 ;
+    END
+  END dout[10]
+  PIN dout[11]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 13.4885 11.634 13.5095 ;
+    END
+  END dout[11]
+  PIN dout[12]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 14.6405 11.634 14.6615 ;
+    END
+  END dout[12]
+  PIN dout[13]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 15.7925 11.634 15.8135 ;
+    END
+  END dout[13]
+  PIN dout[14]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 16.9445 11.634 16.9655 ;
+    END
+  END dout[14]
+  PIN dout[15]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 18.0965 11.634 18.1175 ;
+    END
+  END dout[15]
+  PIN dout[16]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 19.2485 11.634 19.2695 ;
+    END
+  END dout[16]
+  PIN dout[17]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 20.4005 11.634 20.4215 ;
+    END
+  END dout[17]
+  PIN dout[18]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 21.5525 11.634 21.5735 ;
+    END
+  END dout[18]
+  PIN dout[19]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 22.7045 11.634 22.7255 ;
+    END
+  END dout[19]
+  PIN dout[20]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 23.8565 11.634 23.8775 ;
+    END
+  END dout[20]
+  PIN dout[21]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 25.0085 11.634 25.0295 ;
+    END
+  END dout[21]
+  PIN dout[22]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 26.1605 11.634 26.1815 ;
+    END
+  END dout[22]
+  PIN dout[23]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 27.3125 11.634 27.3335 ;
+    END
+  END dout[23]
+  PIN dout[24]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 28.4645 11.634 28.4855 ;
+    END
+  END dout[24]
+  PIN dout[25]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 29.6165 11.634 29.6375 ;
+    END
+  END dout[25]
+  PIN dout[26]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 30.7685 11.634 30.7895 ;
+    END
+  END dout[26]
+  PIN dout[27]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 31.9205 11.634 31.9415 ;
+    END
+  END dout[27]
+  PIN dout[28]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 33.0725 11.634 33.0935 ;
+    END
+  END dout[28]
+  PIN dout[29]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 34.2245 11.634 34.2455 ;
+    END
+  END dout[29]
+  PIN dout[30]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 35.3765 11.634 35.3975 ;
+    END
+  END dout[30]
+  PIN dout[31]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 36.5285 11.634 36.5495 ;
+    END
+  END dout[31]
+  PIN dout[32]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 38.2565 11.634 38.2775 ;
+    END
+  END dout[32]
+  PIN dout[33]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 39.4085 11.634 39.4295 ;
+    END
+  END dout[33]
+  PIN dout[34]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 40.5605 11.634 40.5815 ;
+    END
+  END dout[34]
+  PIN dout[35]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 41.7125 11.634 41.7335 ;
+    END
+  END dout[35]
+  PIN dout[36]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 42.8645 11.634 42.8855 ;
+    END
+  END dout[36]
+  PIN dout[37]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 44.0165 11.634 44.0375 ;
+    END
+  END dout[37]
+  PIN dout[38]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 45.1685 11.634 45.1895 ;
+    END
+  END dout[38]
+  PIN dout[39]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 46.3205 11.634 46.3415 ;
+    END
+  END dout[39]
+  PIN dout[40]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 47.4725 11.634 47.4935 ;
+    END
+  END dout[40]
+  PIN dout[41]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 48.6245 11.634 48.6455 ;
+    END
+  END dout[41]
+  PIN dout[42]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 49.7765 11.634 49.7975 ;
+    END
+  END dout[42]
+  PIN dout[43]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 50.9285 11.634 50.9495 ;
+    END
+  END dout[43]
+  PIN dout[44]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 52.0805 11.634 52.1015 ;
+    END
+  END dout[44]
+  PIN dout[45]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 53.2325 11.634 53.2535 ;
+    END
+  END dout[45]
+  PIN dout[46]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 54.3845 11.634 54.4055 ;
+    END
+  END dout[46]
+  PIN dout[47]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 55.5365 11.634 55.5575 ;
+    END
+  END dout[47]
+  PIN dout[48]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 56.6885 11.634 56.7095 ;
+    END
+  END dout[48]
+  PIN dout[49]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 57.8405 11.634 57.8615 ;
+    END
+  END dout[49]
+  PIN dout[50]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 58.9925 11.634 59.0135 ;
+    END
+  END dout[50]
+  PIN dout[51]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 60.1445 11.634 60.1655 ;
+    END
+  END dout[51]
+  PIN dout[52]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 61.2965 11.634 61.3175 ;
+    END
+  END dout[52]
+  PIN dout[53]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 62.4485 11.634 62.4695 ;
+    END
+  END dout[53]
+  PIN dout[54]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 63.6005 11.634 63.6215 ;
+    END
+  END dout[54]
+  PIN dout[55]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 64.7525 11.634 64.7735 ;
+    END
+  END dout[55]
+  PIN dout[56]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 65.9045 11.634 65.9255 ;
+    END
+  END dout[56]
+  PIN dout[57]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 67.0565 11.634 67.0775 ;
+    END
+  END dout[57]
+  PIN dout[58]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 68.2085 11.634 68.2295 ;
+    END
+  END dout[58]
+  PIN dout[59]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 69.3605 11.634 69.3815 ;
+    END
+  END dout[59]
+  PIN dout[60]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 70.5125 11.634 70.5335 ;
+    END
+  END dout[60]
+  PIN dout[61]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 71.6645 11.634 71.6855 ;
+    END
+  END dout[61]
+  PIN dout[62]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 72.8165 11.634 72.8375 ;
+    END
+  END dout[62]
+  PIN dout[63]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M4 ;
+        RECT 0 73.9685 11.634 73.9895 ;
+    END
+  END dout[63]
+  PIN sae
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.7895 0 5.8105 74.304 ;
+    END
+  END sae
+  PIN ysel[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.404 0 5.425 74.304 ;
+    END
+  END ysel[3]
+  PIN yseln[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 6.083 0 6.104 74.304 ;
+    END
+  END yseln[0]
+  PIN ysel[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.446 0 5.467 74.304 ;
+    END
+  END ysel[2]
+  PIN yseln[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 6.125 0 6.146 74.304 ;
+    END
+  END yseln[1]
+  PIN ysel[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.488 0 5.509 74.304 ;
+    END
+  END ysel[1]
+  PIN yseln[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 6.167 0 6.188 74.304 ;
+    END
+  END yseln[2]
+  PIN ysel[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.53 0 5.551 74.304 ;
+    END
+  END ysel[0]
+  PIN yseln[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 6.209 0 6.23 74.304 ;
+    END
+  END yseln[3]
+  PIN wrenan
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.5965 0 5.6175 74.304 ;
+    END
+  END wrenan
+  PIN wrena
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.6385 0 5.6595 74.304 ;
+    END
+  END wrena
+  PIN blprechn
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER M5 ;
+        RECT 5.6805 0 5.7015 74.304 ;
+    END
+  END blprechn
+  PIN vss
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER BPR ;
+        RECT 0 -0.016 11.634 0.016 ;
+        RECT 0 0.272 11.634 0.304 ;
+        RECT 0 0.56 11.634 0.592 ;
+        RECT 0 0.848 11.634 0.88 ;
+        RECT 0 1.136 11.634 1.168 ;
+        RECT 0 1.424 11.634 1.456 ;
+        RECT 0 1.712 11.634 1.744 ;
+        RECT 0 2 11.634 2.032 ;
+        RECT 0 2.288 11.634 2.32 ;
+        RECT 0 2.576 11.634 2.608 ;
+        RECT 0 2.864 11.634 2.896 ;
+        RECT 0 3.152 11.634 3.184 ;
+        RECT 0 3.44 11.634 3.472 ;
+        RECT 0 3.728 11.634 3.76 ;
+        RECT 0 4.016 11.634 4.048 ;
+        RECT 0 4.304 11.634 4.336 ;
+        RECT 0 4.592 11.634 4.624 ;
+        RECT 0 4.88 11.634 4.912 ;
+        RECT 0 5.168 11.634 5.2 ;
+        RECT 0 5.456 11.634 5.488 ;
+        RECT 0 5.744 11.634 5.776 ;
+        RECT 0 6.032 11.634 6.064 ;
+        RECT 0 6.32 11.634 6.352 ;
+        RECT 0 6.608 11.634 6.64 ;
+        RECT 0 6.896 11.634 6.928 ;
+        RECT 0 7.184 11.634 7.216 ;
+        RECT 0 7.472 11.634 7.504 ;
+        RECT 0 7.76 11.634 7.792 ;
+        RECT 0 8.048 11.634 8.08 ;
+        RECT 0 8.336 11.634 8.368 ;
+        RECT 0 8.624 11.634 8.656 ;
+        RECT 0 8.912 11.634 8.944 ;
+        RECT 0 9.2 11.634 9.232 ;
+        RECT 0 9.488 11.634 9.52 ;
+        RECT 0 9.776 11.634 9.808 ;
+        RECT 0 10.064 11.634 10.096 ;
+        RECT 0 10.352 11.634 10.384 ;
+        RECT 0 10.64 11.634 10.672 ;
+        RECT 0 10.928 11.634 10.96 ;
+        RECT 0 11.216 11.634 11.248 ;
+        RECT 0 11.504 11.634 11.536 ;
+        RECT 0 11.792 11.634 11.824 ;
+        RECT 0 12.08 11.634 12.112 ;
+        RECT 0 12.368 11.634 12.4 ;
+        RECT 0 12.656 11.634 12.688 ;
+        RECT 0 12.944 11.634 12.976 ;
+        RECT 0 13.232 11.634 13.264 ;
+        RECT 0 13.52 11.634 13.552 ;
+        RECT 0 13.808 11.634 13.84 ;
+        RECT 0 14.096 11.634 14.128 ;
+        RECT 0 14.384 11.634 14.416 ;
+        RECT 0 14.672 11.634 14.704 ;
+        RECT 0 14.96 11.634 14.992 ;
+        RECT 0 15.248 11.634 15.28 ;
+        RECT 0 15.536 11.634 15.568 ;
+        RECT 0 15.824 11.634 15.856 ;
+        RECT 0 16.112 11.634 16.144 ;
+        RECT 0 16.4 11.634 16.432 ;
+        RECT 0 16.688 11.634 16.72 ;
+        RECT 0 16.976 11.634 17.008 ;
+        RECT 0 17.264 11.634 17.296 ;
+        RECT 0 17.552 11.634 17.584 ;
+        RECT 0 17.84 11.634 17.872 ;
+        RECT 0 18.128 11.634 18.16 ;
+        RECT 0 18.416 11.634 18.448 ;
+        RECT 0 18.704 11.634 18.736 ;
+        RECT 0 18.992 11.634 19.024 ;
+        RECT 0 19.28 11.634 19.312 ;
+        RECT 0 19.568 11.634 19.6 ;
+        RECT 0 19.856 11.634 19.888 ;
+        RECT 0 20.144 11.634 20.176 ;
+        RECT 0 20.432 11.634 20.464 ;
+        RECT 0 20.72 11.634 20.752 ;
+        RECT 0 21.008 11.634 21.04 ;
+        RECT 0 21.296 11.634 21.328 ;
+        RECT 0 21.584 11.634 21.616 ;
+        RECT 0 21.872 11.634 21.904 ;
+        RECT 0 22.16 11.634 22.192 ;
+        RECT 0 22.448 11.634 22.48 ;
+        RECT 0 22.736 11.634 22.768 ;
+        RECT 0 23.024 11.634 23.056 ;
+        RECT 0 23.312 11.634 23.344 ;
+        RECT 0 23.6 11.634 23.632 ;
+        RECT 0 23.888 11.634 23.92 ;
+        RECT 0 24.176 11.634 24.208 ;
+        RECT 0 24.464 11.634 24.496 ;
+        RECT 0 24.752 11.634 24.784 ;
+        RECT 0 25.04 11.634 25.072 ;
+        RECT 0 25.328 11.634 25.36 ;
+        RECT 0 25.616 11.634 25.648 ;
+        RECT 0 25.904 11.634 25.936 ;
+        RECT 0 26.192 11.634 26.224 ;
+        RECT 0 26.48 11.634 26.512 ;
+        RECT 0 26.768 11.634 26.8 ;
+        RECT 0 27.056 11.634 27.088 ;
+        RECT 0 27.344 11.634 27.376 ;
+        RECT 0 27.632 11.634 27.664 ;
+        RECT 0 27.92 11.634 27.952 ;
+        RECT 0 28.208 11.634 28.24 ;
+        RECT 0 28.496 11.634 28.528 ;
+        RECT 0 28.784 11.634 28.816 ;
+        RECT 0 29.072 11.634 29.104 ;
+        RECT 0 29.36 11.634 29.392 ;
+        RECT 0 29.648 11.634 29.68 ;
+        RECT 0 29.936 11.634 29.968 ;
+        RECT 0 30.224 11.634 30.256 ;
+        RECT 0 30.512 11.634 30.544 ;
+        RECT 0 30.8 11.634 30.832 ;
+        RECT 0 31.088 11.634 31.12 ;
+        RECT 0 31.376 11.634 31.408 ;
+        RECT 0 31.664 11.634 31.696 ;
+        RECT 0 31.952 11.634 31.984 ;
+        RECT 0 32.24 11.634 32.272 ;
+        RECT 0 32.528 11.634 32.56 ;
+        RECT 0 32.816 11.634 32.848 ;
+        RECT 0 33.104 11.634 33.136 ;
+        RECT 0 33.392 11.634 33.424 ;
+        RECT 0 33.68 11.634 33.712 ;
+        RECT 0 33.968 11.634 34 ;
+        RECT 0 34.256 11.634 34.288 ;
+        RECT 0 34.544 11.634 34.576 ;
+        RECT 0 34.832 11.634 34.864 ;
+        RECT 0 35.12 11.634 35.152 ;
+        RECT 0 35.408 11.634 35.44 ;
+        RECT 0 35.696 11.634 35.728 ;
+        RECT 0 35.984 11.634 36.016 ;
+        RECT 0 36.272 11.634 36.304 ;
+        RECT 0 36.56 11.634 36.592 ;
+        RECT 0 36.848 11.634 36.88 ;
+        RECT 0 37.136 11.634 37.168 ;
+        RECT 0 37.424 11.634 37.456 ;
+        RECT 0 37.712 11.634 37.744 ;
+        RECT 0 38 11.634 38.032 ;
+        RECT 0 38.288 11.634 38.32 ;
+        RECT 0 38.576 11.634 38.608 ;
+        RECT 0 38.864 11.634 38.896 ;
+        RECT 0 39.152 11.634 39.184 ;
+        RECT 0 39.44 11.634 39.472 ;
+        RECT 0 39.728 11.634 39.76 ;
+        RECT 0 40.016 11.634 40.048 ;
+        RECT 0 40.304 11.634 40.336 ;
+        RECT 0 40.592 11.634 40.624 ;
+        RECT 0 40.88 11.634 40.912 ;
+        RECT 0 41.168 11.634 41.2 ;
+        RECT 0 41.456 11.634 41.488 ;
+        RECT 0 41.744 11.634 41.776 ;
+        RECT 0 42.032 11.634 42.064 ;
+        RECT 0 42.32 11.634 42.352 ;
+        RECT 0 42.608 11.634 42.64 ;
+        RECT 0 42.896 11.634 42.928 ;
+        RECT 0 43.184 11.634 43.216 ;
+        RECT 0 43.472 11.634 43.504 ;
+        RECT 0 43.76 11.634 43.792 ;
+        RECT 0 44.048 11.634 44.08 ;
+        RECT 0 44.336 11.634 44.368 ;
+        RECT 0 44.624 11.634 44.656 ;
+        RECT 0 44.912 11.634 44.944 ;
+        RECT 0 45.2 11.634 45.232 ;
+        RECT 0 45.488 11.634 45.52 ;
+        RECT 0 45.776 11.634 45.808 ;
+        RECT 0 46.064 11.634 46.096 ;
+        RECT 0 46.352 11.634 46.384 ;
+        RECT 0 46.64 11.634 46.672 ;
+        RECT 0 46.928 11.634 46.96 ;
+        RECT 0 47.216 11.634 47.248 ;
+        RECT 0 47.504 11.634 47.536 ;
+        RECT 0 47.792 11.634 47.824 ;
+        RECT 0 48.08 11.634 48.112 ;
+        RECT 0 48.368 11.634 48.4 ;
+        RECT 0 48.656 11.634 48.688 ;
+        RECT 0 48.944 11.634 48.976 ;
+        RECT 0 49.232 11.634 49.264 ;
+        RECT 0 49.52 11.634 49.552 ;
+        RECT 0 49.808 11.634 49.84 ;
+        RECT 0 50.096 11.634 50.128 ;
+        RECT 0 50.384 11.634 50.416 ;
+        RECT 0 50.672 11.634 50.704 ;
+        RECT 0 50.96 11.634 50.992 ;
+        RECT 0 51.248 11.634 51.28 ;
+        RECT 0 51.536 11.634 51.568 ;
+        RECT 0 51.824 11.634 51.856 ;
+        RECT 0 52.112 11.634 52.144 ;
+        RECT 0 52.4 11.634 52.432 ;
+        RECT 0 52.688 11.634 52.72 ;
+        RECT 0 52.976 11.634 53.008 ;
+        RECT 0 53.264 11.634 53.296 ;
+        RECT 0 53.552 11.634 53.584 ;
+        RECT 0 53.84 11.634 53.872 ;
+        RECT 0 54.128 11.634 54.16 ;
+        RECT 0 54.416 11.634 54.448 ;
+        RECT 0 54.704 11.634 54.736 ;
+        RECT 0 54.992 11.634 55.024 ;
+        RECT 0 55.28 11.634 55.312 ;
+        RECT 0 55.568 11.634 55.6 ;
+        RECT 0 55.856 11.634 55.888 ;
+        RECT 0 56.144 11.634 56.176 ;
+        RECT 0 56.432 11.634 56.464 ;
+        RECT 0 56.72 11.634 56.752 ;
+        RECT 0 57.008 11.634 57.04 ;
+        RECT 0 57.296 11.634 57.328 ;
+        RECT 0 57.584 11.634 57.616 ;
+        RECT 0 57.872 11.634 57.904 ;
+        RECT 0 58.16 11.634 58.192 ;
+        RECT 0 58.448 11.634 58.48 ;
+        RECT 0 58.736 11.634 58.768 ;
+        RECT 0 59.024 11.634 59.056 ;
+        RECT 0 59.312 11.634 59.344 ;
+        RECT 0 59.6 11.634 59.632 ;
+        RECT 0 59.888 11.634 59.92 ;
+        RECT 0 60.176 11.634 60.208 ;
+        RECT 0 60.464 11.634 60.496 ;
+        RECT 0 60.752 11.634 60.784 ;
+        RECT 0 61.04 11.634 61.072 ;
+        RECT 0 61.328 11.634 61.36 ;
+        RECT 0 61.616 11.634 61.648 ;
+        RECT 0 61.904 11.634 61.936 ;
+        RECT 0 62.192 11.634 62.224 ;
+        RECT 0 62.48 11.634 62.512 ;
+        RECT 0 62.768 11.634 62.8 ;
+        RECT 0 63.056 11.634 63.088 ;
+        RECT 0 63.344 11.634 63.376 ;
+        RECT 0 63.632 11.634 63.664 ;
+        RECT 0 63.92 11.634 63.952 ;
+        RECT 0 64.208 11.634 64.24 ;
+        RECT 0 64.496 11.634 64.528 ;
+        RECT 0 64.784 11.634 64.816 ;
+        RECT 0 65.072 11.634 65.104 ;
+        RECT 0 65.36 11.634 65.392 ;
+        RECT 0 65.648 11.634 65.68 ;
+        RECT 0 65.936 11.634 65.968 ;
+        RECT 0 66.224 11.634 66.256 ;
+        RECT 0 66.512 11.634 66.544 ;
+        RECT 0 66.8 11.634 66.832 ;
+        RECT 0 67.088 11.634 67.12 ;
+        RECT 0 67.376 11.634 67.408 ;
+        RECT 0 67.664 11.634 67.696 ;
+        RECT 0 67.952 11.634 67.984 ;
+        RECT 0 68.24 11.634 68.272 ;
+        RECT 0 68.528 11.634 68.56 ;
+        RECT 0 68.816 11.634 68.848 ;
+        RECT 0 69.104 11.634 69.136 ;
+        RECT 0 69.392 11.634 69.424 ;
+        RECT 0 69.68 11.634 69.712 ;
+        RECT 0 69.968 11.634 70 ;
+        RECT 0 70.256 11.634 70.288 ;
+        RECT 0 70.544 11.634 70.576 ;
+        RECT 0 70.832 11.634 70.864 ;
+        RECT 0 71.12 11.634 71.152 ;
+        RECT 0 71.408 11.634 71.44 ;
+        RECT 0 71.696 11.634 71.728 ;
+        RECT 0 71.984 11.634 72.016 ;
+        RECT 0 72.272 11.634 72.304 ;
+        RECT 0 72.56 11.634 72.592 ;
+        RECT 0 72.848 11.634 72.88 ;
+        RECT 0 73.136 11.634 73.168 ;
+        RECT 0 73.424 11.634 73.456 ;
+        RECT 0 73.712 11.634 73.744 ;
+        RECT 0 74 11.634 74.032 ;
+        RECT 0 74.288 11.634 74.32 ;
+    END
+  END vss
+  PIN vdd
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER BPR ;
+        RECT 0 0.128 11.634 0.16 ;
+        RECT 0 0.416 11.634 0.448 ;
+        RECT 0 0.704 11.634 0.736 ;
+        RECT 0 0.992 11.634 1.024 ;
+        RECT 0 1.28 11.634 1.312 ;
+        RECT 0 1.568 11.634 1.6 ;
+        RECT 0 1.856 11.634 1.888 ;
+        RECT 0 2.144 11.634 2.176 ;
+        RECT 0 2.432 11.634 2.464 ;
+        RECT 0 2.72 11.634 2.752 ;
+        RECT 0 3.008 11.634 3.04 ;
+        RECT 0 3.296 11.634 3.328 ;
+        RECT 0 3.584 11.634 3.616 ;
+        RECT 0 3.872 11.634 3.904 ;
+        RECT 0 4.16 11.634 4.192 ;
+        RECT 0 4.448 11.634 4.48 ;
+        RECT 0 4.736 11.634 4.768 ;
+        RECT 0 5.024 11.634 5.056 ;
+        RECT 0 5.312 11.634 5.344 ;
+        RECT 0 5.6 11.634 5.632 ;
+        RECT 0 5.888 11.634 5.92 ;
+        RECT 0 6.176 11.634 6.208 ;
+        RECT 0 6.464 11.634 6.496 ;
+        RECT 0 6.752 11.634 6.784 ;
+        RECT 0 7.04 11.634 7.072 ;
+        RECT 0 7.328 11.634 7.36 ;
+        RECT 0 7.616 11.634 7.648 ;
+        RECT 0 7.904 11.634 7.936 ;
+        RECT 0 8.192 11.634 8.224 ;
+        RECT 0 8.48 11.634 8.512 ;
+        RECT 0 8.768 11.634 8.8 ;
+        RECT 0 9.056 11.634 9.088 ;
+        RECT 0 9.344 11.634 9.376 ;
+        RECT 0 9.632 11.634 9.664 ;
+        RECT 0 9.92 11.634 9.952 ;
+        RECT 0 10.208 11.634 10.24 ;
+        RECT 0 10.496 11.634 10.528 ;
+        RECT 0 10.784 11.634 10.816 ;
+        RECT 0 11.072 11.634 11.104 ;
+        RECT 0 11.36 11.634 11.392 ;
+        RECT 0 11.648 11.634 11.68 ;
+        RECT 0 11.936 11.634 11.968 ;
+        RECT 0 12.224 11.634 12.256 ;
+        RECT 0 12.512 11.634 12.544 ;
+        RECT 0 12.8 11.634 12.832 ;
+        RECT 0 13.088 11.634 13.12 ;
+        RECT 0 13.376 11.634 13.408 ;
+        RECT 0 13.664 11.634 13.696 ;
+        RECT 0 13.952 11.634 13.984 ;
+        RECT 0 14.24 11.634 14.272 ;
+        RECT 0 14.528 11.634 14.56 ;
+        RECT 0 14.816 11.634 14.848 ;
+        RECT 0 15.104 11.634 15.136 ;
+        RECT 0 15.392 11.634 15.424 ;
+        RECT 0 15.68 11.634 15.712 ;
+        RECT 0 15.968 11.634 16 ;
+        RECT 0 16.256 11.634 16.288 ;
+        RECT 0 16.544 11.634 16.576 ;
+        RECT 0 16.832 11.634 16.864 ;
+        RECT 0 17.12 11.634 17.152 ;
+        RECT 0 17.408 11.634 17.44 ;
+        RECT 0 17.696 11.634 17.728 ;
+        RECT 0 17.984 11.634 18.016 ;
+        RECT 0 18.272 11.634 18.304 ;
+        RECT 0 18.56 11.634 18.592 ;
+        RECT 0 18.848 11.634 18.88 ;
+        RECT 0 19.136 11.634 19.168 ;
+        RECT 0 19.424 11.634 19.456 ;
+        RECT 0 19.712 11.634 19.744 ;
+        RECT 0 20 11.634 20.032 ;
+        RECT 0 20.288 11.634 20.32 ;
+        RECT 0 20.576 11.634 20.608 ;
+        RECT 0 20.864 11.634 20.896 ;
+        RECT 0 21.152 11.634 21.184 ;
+        RECT 0 21.44 11.634 21.472 ;
+        RECT 0 21.728 11.634 21.76 ;
+        RECT 0 22.016 11.634 22.048 ;
+        RECT 0 22.304 11.634 22.336 ;
+        RECT 0 22.592 11.634 22.624 ;
+        RECT 0 22.88 11.634 22.912 ;
+        RECT 0 23.168 11.634 23.2 ;
+        RECT 0 23.456 11.634 23.488 ;
+        RECT 0 23.744 11.634 23.776 ;
+        RECT 0 24.032 11.634 24.064 ;
+        RECT 0 24.32 11.634 24.352 ;
+        RECT 0 24.608 11.634 24.64 ;
+        RECT 0 24.896 11.634 24.928 ;
+        RECT 0 25.184 11.634 25.216 ;
+        RECT 0 25.472 11.634 25.504 ;
+        RECT 0 25.76 11.634 25.792 ;
+        RECT 0 26.048 11.634 26.08 ;
+        RECT 0 26.336 11.634 26.368 ;
+        RECT 0 26.624 11.634 26.656 ;
+        RECT 0 26.912 11.634 26.944 ;
+        RECT 0 27.2 11.634 27.232 ;
+        RECT 0 27.488 11.634 27.52 ;
+        RECT 0 27.776 11.634 27.808 ;
+        RECT 0 28.064 11.634 28.096 ;
+        RECT 0 28.352 11.634 28.384 ;
+        RECT 0 28.64 11.634 28.672 ;
+        RECT 0 28.928 11.634 28.96 ;
+        RECT 0 29.216 11.634 29.248 ;
+        RECT 0 29.504 11.634 29.536 ;
+        RECT 0 29.792 11.634 29.824 ;
+        RECT 0 30.08 11.634 30.112 ;
+        RECT 0 30.368 11.634 30.4 ;
+        RECT 0 30.656 11.634 30.688 ;
+        RECT 0 30.944 11.634 30.976 ;
+        RECT 0 31.232 11.634 31.264 ;
+        RECT 0 31.52 11.634 31.552 ;
+        RECT 0 31.808 11.634 31.84 ;
+        RECT 0 32.096 11.634 32.128 ;
+        RECT 0 32.384 11.634 32.416 ;
+        RECT 0 32.672 11.634 32.704 ;
+        RECT 0 32.96 11.634 32.992 ;
+        RECT 0 33.248 11.634 33.28 ;
+        RECT 0 33.536 11.634 33.568 ;
+        RECT 0 33.824 11.634 33.856 ;
+        RECT 0 34.112 11.634 34.144 ;
+        RECT 0 34.4 11.634 34.432 ;
+        RECT 0 34.688 11.634 34.72 ;
+        RECT 0 34.976 11.634 35.008 ;
+        RECT 0 35.264 11.634 35.296 ;
+        RECT 0 35.552 11.634 35.584 ;
+        RECT 0 35.84 11.634 35.872 ;
+        RECT 0 36.128 11.634 36.16 ;
+        RECT 0 36.416 11.634 36.448 ;
+        RECT 0 36.704 11.634 36.736 ;
+        RECT 0 36.992 11.634 37.024 ;
+        RECT 0 37.28 11.634 37.312 ;
+        RECT 0 37.568 11.634 37.6 ;
+        RECT 0 37.856 11.634 37.888 ;
+        RECT 0 38.144 11.634 38.176 ;
+        RECT 0 38.432 11.634 38.464 ;
+        RECT 0 38.72 11.634 38.752 ;
+        RECT 0 39.008 11.634 39.04 ;
+        RECT 0 39.296 11.634 39.328 ;
+        RECT 0 39.584 11.634 39.616 ;
+        RECT 0 39.872 11.634 39.904 ;
+        RECT 0 40.16 11.634 40.192 ;
+        RECT 0 40.448 11.634 40.48 ;
+        RECT 0 40.736 11.634 40.768 ;
+        RECT 0 41.024 11.634 41.056 ;
+        RECT 0 41.312 11.634 41.344 ;
+        RECT 0 41.6 11.634 41.632 ;
+        RECT 0 41.888 11.634 41.92 ;
+        RECT 0 42.176 11.634 42.208 ;
+        RECT 0 42.464 11.634 42.496 ;
+        RECT 0 42.752 11.634 42.784 ;
+        RECT 0 43.04 11.634 43.072 ;
+        RECT 0 43.328 11.634 43.36 ;
+        RECT 0 43.616 11.634 43.648 ;
+        RECT 0 43.904 11.634 43.936 ;
+        RECT 0 44.192 11.634 44.224 ;
+        RECT 0 44.48 11.634 44.512 ;
+        RECT 0 44.768 11.634 44.8 ;
+        RECT 0 45.056 11.634 45.088 ;
+        RECT 0 45.344 11.634 45.376 ;
+        RECT 0 45.632 11.634 45.664 ;
+        RECT 0 45.92 11.634 45.952 ;
+        RECT 0 46.208 11.634 46.24 ;
+        RECT 0 46.496 11.634 46.528 ;
+        RECT 0 46.784 11.634 46.816 ;
+        RECT 0 47.072 11.634 47.104 ;
+        RECT 0 47.36 11.634 47.392 ;
+        RECT 0 47.648 11.634 47.68 ;
+        RECT 0 47.936 11.634 47.968 ;
+        RECT 0 48.224 11.634 48.256 ;
+        RECT 0 48.512 11.634 48.544 ;
+        RECT 0 48.8 11.634 48.832 ;
+        RECT 0 49.088 11.634 49.12 ;
+        RECT 0 49.376 11.634 49.408 ;
+        RECT 0 49.664 11.634 49.696 ;
+        RECT 0 49.952 11.634 49.984 ;
+        RECT 0 50.24 11.634 50.272 ;
+        RECT 0 50.528 11.634 50.56 ;
+        RECT 0 50.816 11.634 50.848 ;
+        RECT 0 51.104 11.634 51.136 ;
+        RECT 0 51.392 11.634 51.424 ;
+        RECT 0 51.68 11.634 51.712 ;
+        RECT 0 51.968 11.634 52 ;
+        RECT 0 52.256 11.634 52.288 ;
+        RECT 0 52.544 11.634 52.576 ;
+        RECT 0 52.832 11.634 52.864 ;
+        RECT 0 53.12 11.634 53.152 ;
+        RECT 0 53.408 11.634 53.44 ;
+        RECT 0 53.696 11.634 53.728 ;
+        RECT 0 53.984 11.634 54.016 ;
+        RECT 0 54.272 11.634 54.304 ;
+        RECT 0 54.56 11.634 54.592 ;
+        RECT 0 54.848 11.634 54.88 ;
+        RECT 0 55.136 11.634 55.168 ;
+        RECT 0 55.424 11.634 55.456 ;
+        RECT 0 55.712 11.634 55.744 ;
+        RECT 0 56 11.634 56.032 ;
+        RECT 0 56.288 11.634 56.32 ;
+        RECT 0 56.576 11.634 56.608 ;
+        RECT 0 56.864 11.634 56.896 ;
+        RECT 0 57.152 11.634 57.184 ;
+        RECT 0 57.44 11.634 57.472 ;
+        RECT 0 57.728 11.634 57.76 ;
+        RECT 0 58.016 11.634 58.048 ;
+        RECT 0 58.304 11.634 58.336 ;
+        RECT 0 58.592 11.634 58.624 ;
+        RECT 0 58.88 11.634 58.912 ;
+        RECT 0 59.168 11.634 59.2 ;
+        RECT 0 59.456 11.634 59.488 ;
+        RECT 0 59.744 11.634 59.776 ;
+        RECT 0 60.032 11.634 60.064 ;
+        RECT 0 60.32 11.634 60.352 ;
+        RECT 0 60.608 11.634 60.64 ;
+        RECT 0 60.896 11.634 60.928 ;
+        RECT 0 61.184 11.634 61.216 ;
+        RECT 0 61.472 11.634 61.504 ;
+        RECT 0 61.76 11.634 61.792 ;
+        RECT 0 62.048 11.634 62.08 ;
+        RECT 0 62.336 11.634 62.368 ;
+        RECT 0 62.624 11.634 62.656 ;
+        RECT 0 62.912 11.634 62.944 ;
+        RECT 0 63.2 11.634 63.232 ;
+        RECT 0 63.488 11.634 63.52 ;
+        RECT 0 63.776 11.634 63.808 ;
+        RECT 0 64.064 11.634 64.096 ;
+        RECT 0 64.352 11.634 64.384 ;
+        RECT 0 64.64 11.634 64.672 ;
+        RECT 0 64.928 11.634 64.96 ;
+        RECT 0 65.216 11.634 65.248 ;
+        RECT 0 65.504 11.634 65.536 ;
+        RECT 0 65.792 11.634 65.824 ;
+        RECT 0 66.08 11.634 66.112 ;
+        RECT 0 66.368 11.634 66.4 ;
+        RECT 0 66.656 11.634 66.688 ;
+        RECT 0 66.944 11.634 66.976 ;
+        RECT 0 67.232 11.634 67.264 ;
+        RECT 0 67.52 11.634 67.552 ;
+        RECT 0 67.808 11.634 67.84 ;
+        RECT 0 68.096 11.634 68.128 ;
+        RECT 0 68.384 11.634 68.416 ;
+        RECT 0 68.672 11.634 68.704 ;
+        RECT 0 68.96 11.634 68.992 ;
+        RECT 0 69.248 11.634 69.28 ;
+        RECT 0 69.536 11.634 69.568 ;
+        RECT 0 69.824 11.634 69.856 ;
+        RECT 0 70.112 11.634 70.144 ;
+        RECT 0 70.4 11.634 70.432 ;
+        RECT 0 70.688 11.634 70.72 ;
+        RECT 0 70.976 11.634 71.008 ;
+        RECT 0 71.264 11.634 71.296 ;
+        RECT 0 71.552 11.634 71.584 ;
+        RECT 0 71.84 11.634 71.872 ;
+        RECT 0 72.128 11.634 72.16 ;
+        RECT 0 72.416 11.634 72.448 ;
+        RECT 0 72.704 11.634 72.736 ;
+        RECT 0 72.992 11.634 73.024 ;
+        RECT 0 73.28 11.634 73.312 ;
+        RECT 0 73.568 11.634 73.6 ;
+        RECT 0 73.856 11.634 73.888 ;
+        RECT 0 74.144 11.634 74.176 ;
+    END
+  END vdd
+  OBS
+    LAYER M5 ;
+      RECT 5.397 0 6.216 74.304 ;
+    LAYER M4 ;
+      RECT 5.397 0 6.216 74.304 ;
+    LAYER M3 ;
+      RECT 0 0 11.634 74.304 ;
+    LAYER M2 ;
+      RECT 0 0 11.634 74.304 ;
+    LAYER M1 ;
+      RECT 0 0 11.634 74.304 ;
+  END
+END gt3_sram_array_128x256
+
+END LIBRARY

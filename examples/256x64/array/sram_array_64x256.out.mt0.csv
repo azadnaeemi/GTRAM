@@ -1,0 +1,5 @@
+$DATA1 SOURCE='PrimeSim HSPICE' VERSION='X-2025.06-SP2 linux64' PARAM_COUNT=0
+$OPTION MEASFORM=3
+.TITLE ''
+pleak_dc,pleak_win,twrite1,twrite2,tdiff,tsa1,chk_q,chk_qb,chk_dout3_pre,chk_dout3_post,chk_dout0_post,temper,alter#
+ 1.949e-06, 2.353e-06, 3.930e-10, 3.904e-10, 2.160e-10, 7.639e-11,   0.7062,   0.1007, 1.199e-06,   0.7000, 1.198e-06,  25.0000,1
